@@ -2,6 +2,7 @@
   "name": "prepify-ai",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Prepify AI — FBISE Class 9 MCQ tests from a real question bank, friend challenges, a leaderboard and an AI study buddy.",
   "scripts": {
     "dev": "next dev",
